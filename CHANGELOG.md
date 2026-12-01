@@ -2,6 +2,32 @@
 
 All notable changes to OBS Companion. Versions marked "preview" work but are still young.
 
+## 0.9.0-preview
+
+**Tables and scoring**
+
+- Set up several tables with their own OBS scenes, camera angles and scoreboards. The score controls follow the table you take live, and Companion restores each table’s match and undo history after a restart.
+- Add the built-in scoreboard to all the scenes for a table, or use your own browser overlay. Table buttons show the players, scores and race length or final result.
+- After a calibrated shot settles, **Table watch** can estimate how many balls are visible. You can mark a potential winning ball or turn on **Watch for 8-ball finish**. Review the hint and confirm the result with the score controls.
+
+**Cameras and live preview**
+
+- Pan, tilt and zoom supported NDI, VISCA or ONVIF cameras from Companion. Use camera presets from the camera controls or add a preset button to your panel.
+- Set how much of a table can be hidden before the director cuts to another view. The **Table cameras** card shows coverage, and **Recent activity** explains why a blocked view stayed on air.
+- Choose **Smooth**, **Detail** or **Paused** for the desktop preview. Studio Mode shows a moving preview alongside the program view.
+
+**Replays, commentary and music**
+
+- Save a break replay from a calibrated view and see when OBS confirms a replay was saved. **Local stream buffer** can preserve local clips when stream trouble starts and after the connection recovers.
+- Set automatic panel buttons to run on match events. **Match automation** shows the current sequence and lets you stop it.
+- Review player intros and statistics lines before they’re spoken. Automatic match calls can wait for a quiet gap in your microphone, and music ducking can lower the music while you speak.
+
+**OBS setup and reliability**
+
+- See whether Companion is connected to OBS and test the WebSocket settings from the selected OBS installation.
+- When OBS uses a Stinger transition, you can select a video from the media library in Companion. This control has been checked with simulated OBS and is still awaiting a live OBS check.
+- Companion keeps a copy of an unreadable settings file and starts with the settings it can recover. Logs rotate at 5 MB so long sessions don’t keep growing the same file.
+
 ## 0.8.3-preview
 
 **Score overlays you already use**

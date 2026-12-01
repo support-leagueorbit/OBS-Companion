@@ -35,6 +35,12 @@ No. An AI can switch scenes and press buttons you've allowed, but it can't start
 **Do I need LeagueOrbit?**
 No. OBS Companion works on its own. If your league uses LeagueOrbit, it can follow a LeagueOrbit table for live scores.
 
+**Can I cover more than one table?**
+Yes. In **Buttons › Tables**, add each table and choose its OBS scene and alternate camera angles. The table buttons on **Live** switch between the matches. Companion restores each table's score after a restart. See the [user guide](docs/USER_GUIDE.md#switch-tables).
+
+**Does the local stream buffer keep my stream online if my connection drops?**
+The buffer saves clips on your computer when it detects an interruption and after recovery. OBS continues streaming over your current internet connection. See the [user guide](docs/USER_GUIDE.md#local-stream-buffer) for setup.
+
 **Does it need the internet?**
 No, except for features you turn on: following a LeagueOrbit table, and checking for new versions if you set an update address. It doesn't send usage data.
 

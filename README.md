@@ -5,12 +5,13 @@
 OBS Companion watches your table cameras and directs OBS for you:
 - cuts to another camera or a holding scene when someone blocks the table, and back when it's clear;
 - keeps names and scores on screen, and shows a winner scene and saves a replay when a match is won;
+- keeps a separate match and scoreboard for each table, with scene buttons to move between tables;
 - builds ready-made scenes with your logo, sponsor and picture in the same place everywhere, and a framed picture-in-picture for a second camera that you can drag anywhere and swap with one click;
 - finds your OBS Studio, reads your current setup, and recommends the best stream settings for your computer (encoder, bitrate, resolution, frame rate), each with a reason;
 - works with your OBS plugins: copy and import filter setups between sources and computers, and use Audio Monitor, Aitum Multistream (for example Facebook alongside YouTube) and DistroAV (NDI) from the control page;
 - lets an AI assistant help through MCP, while a person always stays in charge.
 
-Made by **LeagueOrbit**. Current version: **0.8.3-preview** ([what's new](CHANGELOG.md)).
+Made by **LeagueOrbit**. Current version: **0.9.0-preview** ([what's new](CHANGELOG.md)).
 
 > Preview release: it works, but it's still young. macOS and Linux builds are provided but have had less testing than Windows.
 
@@ -83,6 +84,8 @@ Everything in this preview is free to use, including commercially. Some features
 What's included:
 - automatic camera switching when the table is blocked, with Off / Assist / On modes;
 - score on screen, winner scene and replay on a win;
+- per-table matches and scoreboards, with camera-based winning-ball hints you can review before entering the result;
+- PTZ camera controls, replay confirmation and a local buffer for clips around stream interruptions;
 - ready-made scenes with logo, sponsor and picture slots, and the camera picture-in-picture pair with **Swap cameras**;
 - OBS detection, setup import and best stream settings;
 - custom buttons and graphics packs;
@@ -92,7 +95,7 @@ What's included:
 ## You stay in charge
 
 - **Off** only watches, **Assist** suggests switches, **On** switches by itself.
-- Change anything in OBS yourself and the companion steps back until you've been idle for a while (60 s by default) or press **Resume automation now**.
+- Change anything in OBS yourself and the companion steps back until you've been idle for a while (60 s by default) or press **Resume now**.
 - People beat AI, and AI beats the automatic rules. An AI can turn automation off but never on, and can't change settings.
 - OBS Companion never starts or stops your stream, and never reads your stream key.
 
