@@ -12,7 +12,7 @@ OBS Companion watches your table cameras and directs OBS for you:
 - controls compatible NDI® PTZ cameras directly on Windows with pan, tilt, zoom, focus, home, and camera presets;
 - lets an AI assistant help through MCP, while a person always stays in charge.
 
-Made by **LeagueOrbit**. Current version **0.9.1-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
+Made by **LeagueOrbit**. Current version **0.9.2-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
 
 > Preview release: it works, but it's still young. macOS and Linux builds are provided but have had less testing than Windows.
 
@@ -80,7 +80,7 @@ OBS Companion isn't signed with a paid code-signing certificate, so the first ti
 ## First run
 
 1. **Turn on OBS's WebSocket server:** in OBS, **Tools › WebSocket Server Settings › Enable WebSocket server** (keep authentication on), then **Apply**. OBS Companion reads the password from OBS on the same computer and keeps it in memory only.
-2. **Start OBS Companion.** The control page opens, already signed in. On Windows and Linux a small table icon in the system tray reopens it.
+2. **Start OBS Companion.** Look for the blue ringed-planet icon in the control page and browser tab. On Windows and Linux, the same icon in the system tray reopens the control page.
 3. **Find your OBS** (**OBS** tab › **Which OBS**): the installed copy, a Steam copy and portable copies are found automatically. If yours isn't listed, press **Browse…** (Windows) or paste its path.
 4. **Import your setup** (**OBS** tab › **Your current OBS setup**): it reads your scenes, profile and this computer's hardware. Your stream key is never read. **Use this setup as the starting point** picks your holding and winner scenes and opens camera setup.
 5. **Best stream settings** (**OBS** tab): type your upload speed and check the recommendation. **Apply as a new OBS profile** puts it in a separate profile; your own profile is never changed, and **Switch back to my profile** undoes it.
