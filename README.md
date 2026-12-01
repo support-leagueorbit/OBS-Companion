@@ -9,9 +9,10 @@ OBS Companion watches your table cameras and directs OBS for you:
 - builds ready-made scenes with your logo, sponsor and picture in the same place everywhere, and a framed picture-in-picture for a second camera that you can drag anywhere and swap with one click;
 - finds your OBS Studio, reads your current setup, and recommends the best stream settings for your computer (encoder, bitrate, resolution, frame rate), each with a reason;
 - works with your OBS plugins: copy and import filter setups between sources and computers, and use Audio Monitor, Aitum Multistream (for example Facebook alongside YouTube) and DistroAV (NDI) from the control page;
+- controls compatible NDI® PTZ cameras directly on Windows with pan, tilt, zoom, focus, home, and camera presets;
 - lets an AI assistant help through MCP, while a person always stays in charge.
 
-Made by **LeagueOrbit**. Current version: **0.9.0-preview** ([what's new](CHANGELOG.md)).
+Made by **LeagueOrbit**. Current version **0.9.1-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
 
 > Preview release: it works, but it's still young. macOS and Linux builds are provided but have had less testing than Windows.
 
@@ -25,7 +26,7 @@ Made by **LeagueOrbit**. Current version: **0.9.0-preview** ([what's new](CHANGE
 
 ## Download and install
 
-1. **Download** the file for your computer, and `SHA256SUMS`, from the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest):
+1. **Download** the file for your computer from the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest).
 
    | Computer | File |
    |---|---|
@@ -34,18 +35,44 @@ Made by **LeagueOrbit**. Current version: **0.9.0-preview** ([what's new](CHANGE
    | macOS, Intel | [obs-companion-darwin-amd64.tar.gz](https://github.com/support-leagueorbit/OBS-Companion/releases/latest/download/obs-companion-darwin-amd64.tar.gz) |
    | Linux, 64-bit PC | [obs-companion-linux-amd64.tar.gz](https://github.com/support-leagueorbit/OBS-Companion/releases/latest/download/obs-companion-linux-amd64.tar.gz) |
    | Linux, ARM 64-bit | [obs-companion-linux-arm64.tar.gz](https://github.com/support-leagueorbit/OBS-Companion/releases/latest/download/obs-companion-linux-arm64.tar.gz) |
-   | Checksums | [SHA256SUMS](https://github.com/support-leagueorbit/OBS-Companion/releases/latest/download/SHA256SUMS) |
 
-2. **Check it** in the folder you downloaded to. The number must match the file's line in `SHA256SUMS`; if it doesn't, delete the file and download it again.
+2. **Check it** in the folder you downloaded to. Compare the result with the SHA-256 for that file in the release notes.
    - Windows (Command Prompt or PowerShell): `certutil -hashfile OBS-Companion-Setup-windows-amd64.exe SHA256`
    - macOS: `shasum -a 256 obs-companion-darwin-arm64.tar.gz` (or `-darwin-amd64`)
-   - Linux: `sha256sum --ignore-missing -c SHA256SUMS` (prints `OK` for the file you downloaded)
+   - Linux: `sha256sum obs-companion-linux-amd64.tar.gz` (or `obs-companion-linux-arm64.tar.gz`)
 
 3. **Run it.**
    - Windows: double-click the Setup program. It installs for your user account only.
    - macOS and Linux: unpack the archive (`tar -xzf <file>`) and run `obs-companion` in the `obs-companion` folder.
 
-There is no one-line install command on purpose: piping a script from the internet into a shell runs it before anything can be checked.
+### Download from a terminal
+
+**Windows PowerShell**
+
+```powershell
+irm 'https://github.com/support-leagueorbit/OBS-Companion/releases/latest/download/OBS-Companion-Setup-windows-amd64.exe' -OutFile 'OBS-Companion-Setup-windows-amd64.exe'
+Get-FileHash '.\OBS-Companion-Setup-windows-amd64.exe' -Algorithm SHA256
+```
+
+When the hash matches the release notes, run `.\OBS-Companion-Setup-windows-amd64.exe` to open Setup.
+
+**macOS (Apple silicon)**
+
+```sh
+curl -fLO https://github.com/support-leagueorbit/OBS-Companion/releases/latest/download/obs-companion-darwin-arm64.tar.gz
+shasum -a 256 obs-companion-darwin-arm64.tar.gz
+```
+
+Use `darwin-amd64` in both lines on an Intel Mac. After checking the hash, run `tar -xzf obs-companion-darwin-arm64.tar.gz` (substitute your downloaded file name) and launch `./obs-companion/obs-companion`.
+
+**Linux (64-bit Intel or AMD)**
+
+```sh
+curl -fLO https://github.com/support-leagueorbit/OBS-Companion/releases/latest/download/obs-companion-linux-amd64.tar.gz
+sha256sum obs-companion-linux-amd64.tar.gz
+```
+
+Use `linux-arm64` in both lines on an ARM64 computer. After checking the hash, run `tar -xzf obs-companion-linux-amd64.tar.gz` (substitute your downloaded file name) and launch `./obs-companion/obs-companion`.
 
 ### "Windows protected your PC" / "unknown publisher"
 
@@ -79,7 +106,7 @@ OBS itself is never changed by uninstalling. A profile the companion added (**OB
 
 ## Free features
 
-Everything in this preview is free to use, including commercially. Some features may become part of an optional paid plan in a later version; the core setup tools, one scene with the LeagueOrbit logo, and music stay free.
+OBS Companion is completely free to use, including for commercial streams.
 
 What's included:
 - automatic camera switching when the table is blocked, with Off / Assist / On modes;
@@ -99,6 +126,12 @@ What's included:
 - People beat AI, and AI beats the automatic rules. An AI can turn automation off but never on, and can't change settings.
 - OBS Companion never starts or stops your stream, and never reads your stream key.
 
+## Native NDI® camera control
+
+On Windows, install the vendor's NDI 6 Runtime and add your camera to OBS as a DistroAV source. Open **Cameras → Camera control → Use native NDI** to use variable-speed pan, tilt, and zoom, manual or automatic focus, home, and nine camera presets. The camera must advertise NDI PTZ support. Available lens functions vary by camera. Keep DistroAV's own PTZ option off for that source when using native control. VISCA and ONVIF remain available on supported platforms. [NDI runtime information](https://ndi.video/)
+
+NDI® is a registered trademark of Vizrt NDI AB.
+
 ## Music: OBS Companion AI Music (optional)
 
 [OBS Companion AI Music](https://github.com/support-leagueorbit/OBS-Companion-AI-Music) is a free companion app that composes original background music on your own computer, so you can play it on stream without copyright claims. Pick a style with one click, add or remove instruments, and save your own styles. See its README for the styles and instruments it includes. OBS Companion can start it, add it to OBS as a source, and play or stop music from a button. It's a separate download; OBS Companion works fine without it.
@@ -113,7 +146,7 @@ Any MCP client can use OBS Companion while it's running: command `obs-companion`
 
 ## Privacy
 
-OBS Companion runs on your computer. Camera pictures are analysed there and aren't sent to LeagueOrbit or anyone else; only a phone you've paired on your own network can see the program preview. The control page listens on your computer only, unless you allow paired phones. It doesn't collect or send usage data, and has no advertising or tracking. It only contacts LeagueOrbit (`app.leagueorbit.com`) if you turn on "Follow a LeagueOrbit table", and checks for new versions only if you set an update address. Your OBS WebSocket password and stream key are never saved, shown or sent anywhere.
+OBS Companion runs on your computer and analyses camera pictures locally. The control page listens on your computer unless you allow paired phones. The optional model director sends match observations to whichever model server you configure. A local model server keeps those requests on your computer. OBS Companion has no advertising or usage tracking.
 
 ## Licence
 
@@ -121,4 +154,4 @@ Free to use, including for commercial streams. You may not sell, resell or modif
 
 ## Support
 
-Email **support@leagueorbit.com**, or open an [issue](https://github.com/support-leagueorbit/OBS-Companion/issues). Please don't post stream keys, passwords or AI keys anywhere.
+For questions, feedback, or to ask about making a donation, email **support@leagueorbit.com**. Donations are entirely optional and help support ongoing development. You can also [open an issue](https://github.com/support-leagueorbit/OBS-Companion/issues) for a bug report or feature request.
