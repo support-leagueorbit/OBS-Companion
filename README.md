@@ -12,7 +12,7 @@ OBS Companion watches your table cameras and directs OBS for you:
 - controls compatible NDI® PTZ cameras directly on Windows with pan, tilt, zoom, focus, home, and camera presets;
 - lets an AI assistant help through MCP, while a person always stays in charge.
 
-Made by **LeagueOrbit**. Current version **0.9.2-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
+Made by **LeagueOrbit**. Current version **0.9.3-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
 
 > Preview release: it works, but it's still young. macOS and Linux builds are provided but have had less testing than Windows.
 
@@ -113,6 +113,7 @@ What's included:
 - score on screen, winner scene and replay on a win;
 - per-table matches and scoreboards, with camera-based winning-ball hints you can review before entering the result;
 - PTZ camera controls, replay confirmation and a local buffer for clips around stream interruptions;
+- two commentary voices with recorded match calls and local previews;
 - ready-made scenes with logo, sponsor and picture slots, and the camera picture-in-picture pair with **Swap cameras**;
 - OBS detection, setup import and best stream settings;
 - custom buttons and graphics packs;
@@ -131,6 +132,12 @@ What's included:
 On Windows, install the vendor's NDI 6 Runtime and add your camera to OBS as a DistroAV source. Open **Cameras → Camera control → Use native NDI** to use variable-speed pan, tilt, and zoom, manual or automatic focus, home, and nine camera presets. The camera must advertise NDI PTZ support. Available lens functions vary by camera. Keep DistroAV's own PTZ option off for that source when using native control. VISCA and ONVIF remain available on supported platforms. [NDI runtime information](https://ndi.video/)
 
 NDI® is a registered trademark of Vizrt NDI AB.
+
+## Voice commentary
+
+In **Settings**, open **AI commentary** and choose Miles or Avery. Click **Test voice locally** next to an event to hear its recorded variations through your speakers. Score previews use example names and scores. The bundled recordings play offline at normal speed.
+
+For live player names, scores, ball counts, custom lines, or a different speed, run VoiceStudio with KittenTTS available on the same computer. Companion uses its local speech endpoint on port 3900. For on-stream playback, turn on **Voice commentary** and add the commentary source to your OBS scenes. [VoiceStudio downloads and setup](https://github.com/debpalash/VoiceStudio)
 
 ## Music: OBS Companion AI Music (optional)
 
