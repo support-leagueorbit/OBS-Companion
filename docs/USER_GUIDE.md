@@ -438,7 +438,7 @@ The sun/moon button at the top switches between the dark and light theme. Until 
 
 ## 5. Connecting an AI assistant (MCP)
 
-Any assistant that supports **MCP** (Claude Desktop, Claude Code and many others) can work with the companion **while it's running**.
+Any assistant that supports **MCP** (desktop AI apps, coding assistants and many others) can work with the companion **while it's running**.
 
 **Assistants that start a program** (most desktop apps): add an MCP server with
 - command: the full path to `obs-companion`
@@ -501,7 +501,7 @@ To stop an AI recording scores, untick **AI may record scores**.
 
 **OBS password.** It is read from OBS's settings on this computer and kept in memory only.
 
-**A note on AI assistants with full computer access.** Some AI tools can run any program or read any file as you (Claude Code, for example). Such a tool could read your `api-token` and act as you. Give those tools the same trust you'd give a person at your keyboard, or run them under a separate account.
+**A note on AI assistants with full computer access.** Some AI tools can run any program or read any file as you (coding agents often can). Such a tool could read your `api-token` and act as you. Give those tools the same trust you'd give a person at your keyboard, or run them under a separate account.
 
 ### Music (AI Music app)
 Royalty-free background music from the AI Music app on the same computer. It's off until you turn it on.
