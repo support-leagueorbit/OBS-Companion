@@ -12,7 +12,7 @@ OBS Companion watches your table cameras and directs OBS for you:
 - controls compatible NDI® PTZ cameras directly on Windows with pan, tilt, zoom, focus, home, and camera presets;
 - lets an AI assistant help through MCP, while a person always stays in charge.
 
-Made by **LeagueOrbit**. Current version **0.9.3-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
+Made by **LeagueOrbit**. Current version **0.9.4-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
 
 > Preview release: it works, but it's still young. macOS and Linux builds are provided but have had less testing than Windows.
 
@@ -118,7 +118,7 @@ What's included:
 - OBS detection, setup import and best stream settings;
 - custom buttons and graphics packs;
 - AI assistants through MCP;
-- music through the free [OBS Companion AI Music](https://github.com/support-leagueorbit/OBS-Companion-AI-Music) app.
+- music through the free [RiffSona](https://github.com/support-leagueorbit/RiffSona) app.
 
 ## You stay in charge
 
@@ -139,9 +139,11 @@ In **Settings**, open **AI commentary** and choose Miles or Avery. Click **Test 
 
 For live player names, scores, ball counts, custom lines, or a different speed, run VoiceStudio with KittenTTS available on the same computer. Companion uses its local speech endpoint on port 3900. For on-stream playback, turn on **Voice commentary** and add the commentary source to your OBS scenes. [VoiceStudio downloads and setup](https://github.com/debpalash/VoiceStudio)
 
-## Music: OBS Companion AI Music (optional)
+## Music: RiffSona (optional)
 
-[OBS Companion AI Music](https://github.com/support-leagueorbit/OBS-Companion-AI-Music) is a free companion app that composes original background music on your own computer, so you can play it on stream without copyright claims. Pick a style with one click, add or remove instruments, and save your own styles. See its README for the styles and instruments it includes. OBS Companion can start it, add it to OBS as a source, and play or stop music from a button. It's a separate download; OBS Companion works fine without it.
+[RiffSona](https://github.com/support-leagueorbit/RiffSona) (formerly OBS Companion AI Music) is a free companion app that makes original background music on your own computer, so you can play it on stream without copyright claims. Pick a style with one click, add or remove instruments, and save your own styles. OBS Companion can start it, add it to OBS as a source, and play or stop music from a button. It's a separate download; OBS Companion works fine without it.
+
+Songs you keep in RiffSona Studio show up in Companion's **Music** tab: play one, or run a set (all, favorites or one genre). Each scene can play a set of songs, and a **Now playing** caption shows the song title on stream.
 
 ## LeagueOrbit (optional)
 
