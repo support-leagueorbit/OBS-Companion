@@ -12,7 +12,7 @@ OBS Companion watches your table cameras and directs OBS for you:
 - controls compatible NDI® PTZ cameras directly on Windows with pan, tilt, zoom, focus, home, and camera presets;
 - lets an AI assistant help through MCP, while a person always stays in charge.
 
-Made by **LeagueOrbit**. Current version **0.9.5-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
+Made by **LeagueOrbit**. Current version **0.9.6-preview**. See the [latest release](https://github.com/support-leagueorbit/OBS-Companion/releases/latest) for changes and checksums.
 
 > Preview release: it works, but it's still young. macOS and Linux builds are provided but have had less testing than Windows.
 
@@ -22,7 +22,7 @@ Made by **LeagueOrbit**. Current version **0.9.5-preview**. See the [latest rele
 - **Windows 10 or 11** (64-bit). The control page opens in its own window (Microsoft Edge WebView2, built into Windows 11 and most Windows 10 PCs), or in your browser if WebView2 is missing.
 - **macOS 12 Monterey or newer** (Apple silicon or Intel), or **Linux** (64-bit PC or ARM 64-bit) with a web browser.
 - Your table cameras added to OBS as sources, one scene per camera.
-- No administrator rights: it installs for your user account only.
+- On Windows, installing for everyone on the computer needs administrator permission once. Without it, Setup can install for your own account only.
 
 ## Download and install
 
@@ -42,7 +42,7 @@ Made by **LeagueOrbit**. Current version **0.9.5-preview**. See the [latest rele
    - Linux: `sha256sum obs-companion-linux-amd64.tar.gz` (or `obs-companion-linux-arm64.tar.gz`)
 
 3. **Run it.**
-   - Windows: double-click the Setup program. It installs for your user account only.
+   - Windows: double-click the Setup program. Choose **Yes** to install for everyone on the computer (Windows asks for administrator permission once, and every account gets it in the Start menu), or **No** to install for your own account only. Each account keeps its own settings.
    - macOS and Linux: unpack the archive (`tar -xzf <file>`) and run `obs-companion` in the `obs-companion` folder.
 
 ### Download from a terminal
